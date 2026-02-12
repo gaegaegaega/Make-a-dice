@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="Tjo5ch2]+ZCek_x(k;){">text_list</variable><variable id="0VSQ#u}yE?y{qo+-NNbc">list</variable></variables><block type="function_definition" id="UI!**D}b4HHxMsI(Nqsh" x="972" y="-215"><mutation name="SetDicePattern" functionid="I44ic)579#$9r/B6$sYE"></mutation><field name="function_name">SetDicePattern</field><statement name="STACK"><block type="variables_set" id="osHLL[zi~Bk*[N%rZ.9|"><field name="VAR" id="0VSQ#u}yE?y{qo+-NNbc">list</field><value name="VALUE"><shadow type="math_number" id="0XQw1c*~c+_SU)ak1JsS"><field name="NUM">0</field></shadow><block type="lists_create_with" id="1XU4BD;hX+UBvM@Byc+^" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><block type="device_build_image" id="Bj@bdCgz5.yWbB|=^1~k"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><block type="device_build_image" id="xT/6L.TN=+pN@KXH}Es("><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . . . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><block type="device_build_image" id="?;uJ:8|i1Q{=xAZQVFEB"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . # . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><block type="device_build_image" id="oLERw!WDE;.}f%M8;vl="><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><block type="device_build_image" id="w1zWW`%#fD`=@v/)i=^0"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><block type="device_build_image" id="TJAlq@LD??nY*|?TH({x"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block><block type="pxt-on-start" id="z*=W[|GaE+-dtp9)}^4," x="0" y="0"><statement name="HANDLER"><block type="function_call" id="!V(JBA2Plrr1A|!?6#[w"><mutation name="SetDicePattern" functionid="I44ic)579#$9r/B6$sYE"></mutation><next><block type="function_call" id="E-S}f3F%;qnP759j^;(e"><mutation name="RollDice" functionid="vklT=2^7~EL);ef2{!(F"></mutation></block></next></block></statement></block><block type="device_gesture_event" id="~qfa:^!L;_vThG(y5_#b" x="153" y="234"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="function_call" id="]C7?!-*A_mCID30.!ByD"><mutation name="RollDice" functionid="vklT=2^7~EL);ef2{!(F"></mutation></block></statement></block><block type="function_definition" id="nOBTuYZM-FA8Uq~PudW]" x="8" y="392"><mutation name="RollDice" functionid="vklT=2^7~EL);ef2{!(F"></mutation><field name="function_name">RollDice</field><statement name="STACK"><block type="device_show_image_offset" id="rFj)bf.EkfO6A)3O%I1m"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="dY-=1Kf@R}_~i25QW[l3"><value name="LIST"><block type="variables_get" id="lh*oT-4MgZXy;aFaI5Rr"><field name="VAR" id="0VSQ#u}yE?y{qo+-NNbc">list</field></block></value><value name="INDEX"><shadow type="math_number" id="I?35LGyR|.V{:J?2W5Gz"><field name="NUM">0</field></shadow><block type="device_random" id="67h-!MX!(c.|q{pB3:1q"><value name="min"><shadow type="math_number" id="w?`/l0zrVav]fz9jzf.a"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="5o9:My/t4{Nf7I_pD4-A"><field name="NUM">5</field></shadow></value></block></value></block></value><value name="offset"><shadow type="math_number" id="]=Y$$**,v[E,q/%Tk$bq"><field name="NUM">0</field></shadow></value></block></statement></block></xml>
